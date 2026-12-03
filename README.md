@@ -117,4 +117,3 @@ Through this project, I aim to demonstrate practical knowledge of:
 
 Note: This README describes the proposed architecture and current learning progress. Implementation details, architecture diagrams, screenshots, testing results, and Terraform code will be added as the project progresses.
 
-This project is being developed as part of my hands-on AWS Solutions Architect portfolio.
