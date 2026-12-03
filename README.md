@@ -1,2 +1,120 @@
-# anycompany-three-tier-aws-architecture
-A highly available and scalable three-tier web application architecture built on AWS.
+Anycompany – Three-Tier Web Application on AWS
+
+Project Overview
+
+This project focuses on designing and building a highly available, scalable, secure, and cost conscious three-tier web application architecture using Amazon Web Services (AWS).
+The project uses an e-commerce business called Anycompany as its business scenario.
+The goal is to design an AWS infrastructure that can support business growth, improve application availability, protect customer data, and provide a reliable user experience.
+
+
+Business Problem
+
+Anycompany wants to improve its existing web application infrastructure because of the following challenges:
+
+1 The website experiences performance issues during periods of high traffic.
+2 A single server failure could make the application unavailable.
+3 Customer and business data require stronger protection.
+4 The existing infrastructure has limited scalability.
+5 The business needs better monitoring and cost management.
+
+
+Project Objectives
+
+The objectives are to:
+- Build a secure and scalable AWS environment.
+- Separate the application into three logical tiers.
+- Improve availability across multiple Availability Zones.
+- Protect the database within private network subnets.
+- Use load balancing and Auto Scaling to handle changing traffic.
+- Implement monitoring and operational visibility.
+- Apply AWS security best practices.
+
+
+Proposed Architecture
+
+The application will use three logical tiers:
+1 Presentation Tier: This will handles incoming web requests through an Application Load Balancer.
+
+2 Application Tier: This will runs the application on Amazon EC2 instances distributed across private subnets.
+
+3 Database Tier: This will store application data using Amazon RDS in private database subnets.
+
+
+Planned Network Design
+The proposed architecture includes:
+
+-One custom Amazon VPC.
+-Two Availability Zones.
+-Two public subnets.
+-Two private application subnets.
+-Two private database subnets.
+-An Internet Gateway.
+-NAT Gateway connectivity where required.
+-An Application Load Balancer.
+-An EC2 Auto Scaling Group.
+-An Amazon RDS database.
+
+
+AWS Services 
+
+> Amazon VPC - Provides an isolated network environment
+> Subnets - Separate resources into network tiers
+> Internet Gateway - Enables internet connectivity for public resources
+> NAT Gateway - Allows private resources to initiate outbound internet connections
+> Application Load Balancer - Distributes incoming application traffic
+> Amazon EC2 - Hosts the application
+> Auto Scaling - Adjusts application capacity
+> Amazon RDS - Provides managed relational database services
+> Security Groups - Controls network traffic
+> AWS IAM - Manages access and permissions
+> Amazon CloudWatch - Provides monitoring, metrics,and logs.
+
+
+Security Considerations
+
+Security will be implemented using:
+- Public and private subnet separation.
+- Security Groups with least-privilege traffic rules.
+- IAM permissions following the principle of least privilege.
+- Private database connectivity.
+- Secure application-to-database communication.
+- Monitoring and logging.
+
+
+Project Implementation Roadmap
+
+1- Business requirements and architecture design.
+2- VPC and network infrastructure implementation.
+3- Application tier implementation.
+4- Database tier implementation.
+5- Security, monitoring, and testing.
+6- Infrastructure automation using Terraform.
+7- Final documentation and portfolio presentation.
+
+
+Current Project Status
+[x]- Project idea and business scenario defined.
+[x]- Business requirements identified.
+[x]- Initial architecture designed.
+[ ]- AWS network infrastructure implementation.
+[ ]- Application deployment.
+[ ]- Database configuration.
+[ ]- Security and monitoring.
+[ ]- Terraform implementation.
+[ ]- Final testing and documentation.
+
+
+Learning Objectives
+
+Through this project, I aim to demonstrate practical knowledge of:
+
+- AWS networking and VPC architecture.
+- High availability and fault tolerance.
+- EC2, Application Load Balancing, and Auto Scaling.
+- Amazon RDS and database security.
+- AWS IAM and Security Groups.
+- CloudWatch monitoring.
+- Infrastructure as Code using Terraform.
+
+
+Note: This README describes the proposed architecture and current learning progress. Implementation details, architecture diagrams, screenshots, testing results, and Terraform code will be added as the project progresses.
