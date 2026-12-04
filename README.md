@@ -4,7 +4,7 @@ Project Overview
 
 This project focuses on designing and building a highly available, scalable, secure, and cost-conscious three-tier web application architecture using Amazon Web Services (AWS).
 
-The project uses a fictional e-commerce business called Anycompany as its business scenario.
+The project uses an e-commerce business called Anycompany as its business scenario.
 
 The goal is to design an AWS infrastructure that can support business growth, improve application availability, protect customer data, and provide a reliable user experience.
 
