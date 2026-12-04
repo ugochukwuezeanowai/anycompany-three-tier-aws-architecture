@@ -1,6 +1,6 @@
-Anycompany – Three-Tier Web Application on AWS
+# Anycompany – Three-Tier Web Application on AWS
 
-Project Overview
+## Project Overview
 
 This project focuses on designing and building a highly available, scalable, secure, and cost-conscious three-tier web application architecture using Amazon Web Services (AWS).
 
@@ -8,7 +8,15 @@ The project uses an e-commerce business called Anycompany as its business scenar
 
 The goal is to design an AWS infrastructure that can support business growth, improve application availability, protect customer data, and provide a reliable user experience.
 
-Business Problem
+## Architecture Diagram
+
+![Architecture diagram](documentation/architecture.png)
+
+## Project Documentation
+
+- [Phase 1: Architecture Design](documentation/phase-1-architecture-design.md)
+
+## Business Problem
 
 Anycompany wants to improve its existing web application infrastructure because of the following challenges:
 
@@ -18,7 +26,7 @@ Anycompany wants to improve its existing web application infrastructure because 
 - The existing infrastructure has limited scalability.
 - The business needs better monitoring and cost management.
 
-Project Objectives
+## Project Objectives
 
 The objectives are to:
 
@@ -30,7 +38,7 @@ The objectives are to:
 - Implement monitoring and operational visibility.
 - Apply AWS security best practices.
 
-Proposed Architecture
+## Proposed Architecture
 
 The application will use three logical tiers:
 
@@ -38,7 +46,7 @@ The application will use three logical tiers:
 2. Application Tier: Runs the application on Amazon EC2 instances distributed across private subnets.
 3. Database Tier: Stores application data using Amazon RDS in private database subnets.
 
-Planned Network Design
+## Planned Network Design
 
 The proposed architecture includes:
 
@@ -53,22 +61,23 @@ The proposed architecture includes:
 - An EC2 Auto Scaling Group.
 - An Amazon RDS database.
 
-AWS Services
+## AWS Services
 
-AWS Service| Purpose
-Amazon VPC| Provides an isolated network environment
-Subnets| Separate resources into network tiers
-Internet Gateway| Enables internet connectivity for public resources
-NAT Gateway| Allows private resources to initiate outbound internet connections
-Application Load Balancer| Distributes incoming application traffic
-Amazon EC2| Hosts the application
-Auto Scaling| Adjusts application capacity
-Amazon RDS| Provides managed relational database services
-Security Groups| Controls network traffic
-AWS IAM| Manages access and permissions
-Amazon CloudWatch| Provides monitoring, metrics, and logs
+| AWS Service | Purpose |
+|---|---|
+| Amazon VPC | Provides an isolated network environment |
+| Subnets | Separate resources into network tiers |
+| Internet Gateway | Enables internet connectivity for public resources |
+| NAT Gateway | Allows private resources to initiate outbound internet connections |
+| Application Load Balancer | Distributes incoming application traffic |
+| Amazon EC2 | Hosts the application |
+| Auto Scaling | Adjusts application capacity |
+| Amazon RDS | Provides managed relational database services |
+| Security Groups | Controls network traffic |
+| AWS IAM | Manages access and permissions |
+| Amazon CloudWatch | Provides monitoring, metrics, and logs |
 
-Security Considerations
+## Security Considerations
 
 Security will be implemented using:
 
@@ -79,7 +88,7 @@ Security will be implemented using:
 - Secure application-to-database communication.
 - Monitoring and logging.
 
-Project Implementation Roadmap
+## Project Implementation Roadmap
 
 1. Business requirements and architecture design.
 2. VPC and network infrastructure implementation.
@@ -89,7 +98,7 @@ Project Implementation Roadmap
 6. Infrastructure automation using Terraform.
 7. Final documentation and portfolio presentation.
 
-Current Project Status
+## Current Project Status
 
 - [x] Project idea and business scenario defined.
 - [x] Business requirements identified.
@@ -101,7 +110,7 @@ Current Project Status
 - [ ] Terraform implementation.
 - [ ] Final testing and documentation.
 
-Learning Objectives
+## Learning Objectives
 
 Through this project, I aim to demonstrate practical knowledge of:
 
@@ -115,5 +124,5 @@ Through this project, I aim to demonstrate practical knowledge of:
 
 ---
 
-Note: This README describes the proposed architecture and current learning progress. Implementation details, architecture diagrams, screenshots, testing results, and Terraform code will be added as the project progresses.
+Note: This README describes the proposed architecture and current learning progress. Implementation details, screenshots, testing results, and Terraform code will be added as the project progresses.
 
