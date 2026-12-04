@@ -4,7 +4,7 @@
 
 This project involves designing a highly available, scalable, secure, and cost-conscious three-tier web application architecture using Amazon Web Services (AWS).
 
-The business scenario is based on a e-commerce company called **Anycompany**.
+The business scenario is based on an e-commerce company called **Anycompany**.
 
 Anycompany wants to improve the reliability, performance, security, and scalability of its online shopping platform.
 
@@ -35,13 +35,13 @@ The proposed architecture aims to:
 
 The solution uses a custom Amazon Virtual Private Cloud (VPC) deployed across two Availability Zones.
 
-The VPC is divided into six subnets:
+The VPC uses the IP range `10.0.0.0/16` and is divided into six subnets:
 
 | Subnet | Availability Zone A | Availability Zone B |
 |---|---|---|
-| Public subnet | Public Subnet A | Public Subnet B |
-| Private application subnet | App Subnet A | App Subnet B |
-| Private database subnet | DB Subnet A | DB Subnet B |
+| Public subnet | Public Subnet A (10.0.1.0/24) | Public Subnet B (10.0.2.0/24) |
+| Private application subnet | App Subnet A (10.0.11.0/24) | App Subnet B (10.0.12.0/24) |
+| Private database subnet | DB Subnet A (10.0.21.0/24) | DB Subnet B (10.0.22.0/24) |
 
 ### Architecture Components
 
