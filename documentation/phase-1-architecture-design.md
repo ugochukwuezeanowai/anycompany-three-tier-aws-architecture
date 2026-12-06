@@ -83,7 +83,7 @@ Maintains the desired number of EC2 instances and can increase or decrease capac
 
 **10. Amazon RDS**
 
-Provides a managed relational database service for storing application data. Multi-AZ deployment will be evaluated to improve database availability.
+Provides a managed relational database service for storing application data. The database will use an Amazon RDS Multi-AZ deployment, with a primary database instance and a standby instance in a separate Availability Zone to improve availability and support automatic failover.
 
 **11. Amazon CloudWatch**
 
