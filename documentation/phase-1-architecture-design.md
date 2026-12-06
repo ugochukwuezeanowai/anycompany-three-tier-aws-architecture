@@ -92,7 +92,7 @@ Provides monitoring through metrics, logs, and alarms.
 ## 5. High-Level Architecture Diagram
 
 The following diagram represents the proposed architecture. It is a design diagram, not evidence of deployed AWS resources.
-![Architecture diagram](architecture.png)
+![Anycompany Three-Tier Architecture](../architecture.png)
 
 ## 6. How the Architecture Works
 
