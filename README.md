@@ -10,7 +10,7 @@ The goal is to design an AWS infrastructure that can support business growth, im
 
 ## Architecture Diagram
 
-![Architecture diagram](documentation/architecture.png)
+![Anycompany Three-Tier Architecture](architecture.png)
 
 ## Project Documentation
 
