@@ -5,7 +5,7 @@ Phase 1 was the design ([phase-1-architecture-design.md](phase-1-architecture-de
 - **Region:** ca-central-1 (Canada Central), two Availability Zones (1a, 1b)
 - **Tag on everything:** `Project=anycompany-three-tier`
 - **Account:** AWS free plan (credit-based). No paid upgrade.
-- **Build dates:** foundation on Dec 7, 2026. Compute, database and tests on Dec 9, 2026 (about 3 hours), then everything billable was torn down.
+- **Build dates:** foundation on Dec 7, 2026. Compute, database and tests on Dec 9 2026, then everything billable was torn down.
 
 > Account IDs and email addresses are blacked out in all screenshots.
 
