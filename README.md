@@ -126,3 +126,20 @@ Through this project, I aim to demonstrate practical knowledge of:
 
 Note: This README describes the proposed architecture and current learning progress. Implementation details, screenshots, testing results, and Terraform code will be added as the project progresses.
 
+## Phase 2: Build (AWS Console)
+
+I built the design by hand in the AWS console (ca-central-1) to understand each piece before automating it.
+
+- Custom VPC with public, app and DB subnets across two AZs
+- Internet Gateway, one NAT Gateway per AZ, isolated DB route table
+- Security groups chained SG-to-SG: internet → ALB → app → DB
+- Application Load Balancer, Auto Scaling group (2 to 4, CPU target tracking), launch template with IMDSv2 and SSM access (no SSH)
+- RDS MySQL (Single-AZ, because the free plan blocks Multi-AZ)
+- CloudWatch alarms with SNS email alerts
+- Tested load balancing across AZs, self-healing after terminating an instance, and app-to-database connectivity
+- Total cost: roughly $0.20 to $0.25 per hour for under 3 hours, then torn down
+
+Full walkthrough with screenshots, trade-offs and lessons: [documentation/phase-2-build.md](documentation/phase-2-build.md)
+
+**Next:** Phase 3, rebuild with Terraform, add HTTPS, Secrets Manager and VPC endpoints.
+
