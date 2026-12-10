@@ -168,7 +168,7 @@ SNS topic `anycompany-alerts` with a confirmed email subscription. Two alarms:
 - Creating an SNS subscription from inside the topic page avoids the "TopicArn" error.
 
 ## Cost and teardown
-Running cost was roughly $0.20 to $0.25 per hour, mostly the two NAT Gateways, the ALB and RDS. The whole session ran under 3 hours and drew on free-plan credits, not cash.
+Running cost was roughly $0.20 to $0.25 per hour, mostly the two NAT Gateways, the ALB and RDS. The whole session drew on free-plan credits, not cash. Everything billable was deleted afterwards.
 
 Teardown order: ASG, ALB, target group, RDS (no final snapshot), NAT Gateways, release Elastic IPs, remove blackhole routes, then alarms, SNS topic, launch template, IAM role and DB subnet group. I kept the VPC, subnets, route tables, Internet Gateway and security groups because they are free.
 
