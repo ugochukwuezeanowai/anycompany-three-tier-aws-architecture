@@ -165,7 +165,6 @@ SNS topic `anycompany-alerts` with a confirmed email subscription. Two alarms:
 - The free plan blocks RDS Multi-AZ and the Production template. Check plan limits before designing.
 - RDS Easy create uses the default VPC. Use Full configuration for a custom VPC.
 - The `mariadb105` client does not accept `--ssl-mode`. Remove it from the command the console suggests.
-- Tags set in a launch template's resource tags did not always reach instances, so my instances had no Name tag. Cosmetic, but Terraform will set it explicitly.
 - Creating an SNS subscription from inside the topic page avoids the "TopicArn" error.
 
 ## Cost and teardown
