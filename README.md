@@ -138,7 +138,7 @@ I built the design by hand in the AWS console (ca-central-1) to understand each 
 - RDS MySQL (Single-AZ, because the free plan blocks Multi-AZ)
 - CloudWatch alarms with SNS email alerts
 - Tested load balancing across AZs, self-healing after terminating an instance, and app-to-database connectivity
-- Total cost: roughly $0.20 to $0.25 per hour for under 3 hours, then torn down
+- Total cost: roughly $0.20 to $0.25 per hour . Everything billable was deleted afterwards.
 
 Full walkthrough with screenshots, trade-offs and lessons: [documentation/phase-2-build.md](documentation/phase-2-build.md)
 
