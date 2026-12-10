@@ -100,15 +100,15 @@ Security will be implemented using:
 
 ## Current Project Status
 
-- [x] Project idea and business scenario defined.
-- [x] Business requirements identified.
-- [x] Initial architecture designed.
-- [ ] AWS network infrastructure implementation.
-- [ ] Application deployment.
-- [ ] Database configuration.
-- [ ] Security and monitoring.
-- [ ] Terraform implementation.
-- [ ] Final testing and documentation.
+- [x] Project idea and business scenario defined
+- [x] Business requirements identified
+- [x] Initial architecture designed (Phase 1)
+- [x] AWS network infrastructure implemented (Phase 2)
+- [x] Application deployment (ALB, Auto Scaling group, EC2 behind private subnets)
+- [x] Database configuration (RDS MySQL, Single-AZ on the free plan)
+- [x] Security and monitoring (security group chaining, SSM, IMDSv2, CloudWatch alarms with SNS)
+- [ ] Terraform implementation (Phase 3)
+- [ ] Final testing and documentation
 
 ## Learning Objectives
 
