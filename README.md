@@ -126,7 +126,7 @@ Through this project, I aim to demonstrate practical knowledge of:
 
 Note: This README describes the proposed architecture and current learning progress. Implementation details, screenshots, testing results, and Terraform code will be added as the project progresses.
 
-The screenshots and test results are now in documentation/phase-2-build.md, with Terraform code to follow in Phase 3
+The screenshots and test results are now in  [documentation/phase-2-build.md](documentation/phase-2-build.md) with Terraform code to follow in Phase 3
 
 ## Phase 2: Build (AWS Console)
 
