@@ -15,7 +15,9 @@ The goal is to design an AWS infrastructure that can support business growth, im
 ## Project Documentation
 
 - [Phase 1: Architecture Design](documentation/phase-1-architecture-design.md)
-
+- [Phase 2: Build in the AWS Console](documentation/phase-2-build.md)
+- [Phase 3: Terraform, HTTPS and Secrets Manager](documentation/phase-3-terraform.md)
+  
 ## Business Problem
 
 Anycompany wants to improve its existing web application infrastructure because of the following challenges:
@@ -76,6 +78,11 @@ The proposed architecture includes:
 | Security Groups | Controls network traffic |
 | AWS IAM | Manages access and permissions |
 | Amazon CloudWatch | Provides monitoring, metrics, and logs |
+| AWS Certificate Manager (ACM) | Provides the TLS certificate for HTTPS on the load balancer |
+| AWS Secrets Manager | Stores the database master password, managed by RDS |
+| Amazon SNS | Sends email alerts when CloudWatch alarms trigger |
+| AWS Systems Manager | Gives shell access to the servers through Session Manager, so no SSH is needed |
+| VPC Gateway Endpoint (S3) | Gives private servers a private route to S3 for package downloads |
 
 ## Security Considerations
 
