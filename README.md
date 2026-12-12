@@ -124,7 +124,7 @@ Through this project, I aim to demonstrate practical knowledge of:
 
 ---
 
-Note: This README describes the architecture and my progress. Phase 2 screenshots and test results are in   [documentation/phase-2-build.md](documentation/phase-2-build.md). [documentation/phase-3-build.md](documentation/phase-3-build.md
+Note: This README describes the architecture and my progress. Phase 2 screenshots and test results are in [documentation/phase-2-build.md](documentation/phase-2-build.md). The Phase 3 Terraform build, HTTPS setup and test results are in [documentation/phase-3-terraform.md](documentation/phase-3-terraform.md).
 
 
 ## Phase 2: Build (AWS Console)
