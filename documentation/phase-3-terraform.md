@@ -204,10 +204,3 @@ The load balancer shows both listeners: HTTPS:443 forwards to the target group w
 ## What the demo does not cover
 - The demo page does not query the database. App-to-database connectivity was proven in Phase 2 with a real MySQL login. In Phase 3 I verified that the database is available, private, and has an active managed secret.
 - No application reads the secret yet.
-
-## Next
-- Remote Terraform state (S3 bucket with locking) so state outlives CloudShell
-- Route 53 alias record and a certificate managed in Terraform, if a domain is bought
-- Optional interface endpoints behind a variable
-- Multi-AZ RDS on a paid plan, and a CloudWatch dashboard
-- GitHub Actions with OIDC for `plan` on pull requests
