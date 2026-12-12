@@ -124,7 +124,7 @@ Through this project, I aim to demonstrate practical knowledge of:
 
 ---
 
-Note: This README describes the architecture and my progress. Phase 2 screenshots and test results are in   [documentation/phase-2-build.md](documentation/phase-2-build.md). Terraform code will follow in Phase 3.
+Note: This README describes the architecture and my progress. Phase 2 screenshots and test results are in   [documentation/phase-2-build.md](documentation/phase-2-build.md). documentation/phase-3-terraform.md
 
 
 ## Phase 2: Build (AWS Console)
@@ -142,7 +142,7 @@ I built the design by hand in the AWS console (ca-central-1) to understand each 
 
 Full walkthrough with screenshots, trade-offs and lessons: [documentation/phase-2-build.md](documentation/phase-2-build.md)
 
-**Next:** Phase 3, rebuild with Terraform, add HTTPS, Secrets Manager and VPC endpoints.
+
 
 ## Phase 3: Terraform, HTTPS and Secrets Manager
 
