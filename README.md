@@ -107,8 +107,8 @@ Security will be implemented using:
 - [x] Application deployment (ALB, Auto Scaling group, EC2 behind private subnets)
 - [x] Database configuration (RDS MySQL, Single-AZ on the free plan)
 - [x] Security and monitoring (security group chaining, SSM, IMDSv2, CloudWatch alarms with SNS)
-- [ ] Terraform implementation (Phase 3)
-- [ ] Final testing and documentation
+- [x] Terraform implementation, HTTPS and Secrets Manager (Phase 3)
+- [x] Final testing and documentation
 
 ## Learning Objectives
 
@@ -143,4 +143,22 @@ I built the design by hand in the AWS console (ca-central-1) to understand each 
 Full walkthrough with screenshots, trade-offs and lessons: [documentation/phase-2-build.md](documentation/phase-2-build.md)
 
 **Next:** Phase 3, rebuild with Terraform, add HTTPS, Secrets Manager and VPC endpoints.
+
+## Phase 3: Terraform, HTTPS and Secrets Manager
+
+I rebuilt the same three-tier design as code with Terraform (run from AWS CloudShell, ca-central-1), then added the pieces the console build did not have.
+
+- 7 Terraform files, 48 resources, one `terraform apply` to build and one `terraform destroy` to remove everything
+- Same design as Phase 2: custom VPC, public/app/DB subnets across two AZs, NAT gateway per AZ, ALB, Auto Scaling group (SSM, IMDSv2, no SSH), private RDS MySQL, CloudWatch alarms with SNS email alerts
+- **HTTPS:** ACM certificate on the ALB (TLS 1.3 / 1.2 policy), port 443 allowed, and HTTP redirects to HTTPS with a 301
+- **Secrets Manager:** RDS generates and stores the master password, so no password appears in code, state or this repo
+- Free S3 gateway endpoint on the private route tables
+- DNS is hosted at ACLClouds (free subdomain), not Route 53. Route 53 is the production choice, because an alias record follows the load balancer automatically
+- Tested: load balancing across both AZs, self-healing after terminating an instance, valid HTTPS certificate, HTTP-to-HTTPS redirect, SNS alert email, private database with an active managed secret
+- Cost: about $0.25 to $0.30 per hour while running, short test runs, everything destroyed afterwards
+
+Full walkthrough with screenshots, trade-offs and lessons: [documentation/phase-3-terraform.md](documentation/phase-3-terraform.md) · Code: [terraform/](terraform/)
+
+
+
 
