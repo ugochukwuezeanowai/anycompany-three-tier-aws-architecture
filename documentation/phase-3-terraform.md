@@ -6,7 +6,7 @@ Phase 2 built the architecture by hand in the console ([phase-2-build.md](phase-
 - **Tool:** Terraform v1.17.3, AWS provider 6.x, run from AWS CloudShell
 - **Tag on everything:** `Project=anycompany-three-tier` (set once with `default_tags`)
 - **Account:** AWS free plan (credit-based). No paid upgrade.
-- - **Cost:** about $0.25 to $0.30 per hour while the stack runs. The whole of Phase 3 cost under $1 in total, and everything was destroyed after each test.
+- **Cost:** about $0.25 to $0.30 per hour while the stack runs. The whole of Phase 3 cost under $1 in total, and everything was destroyed after the tests.
 - **Test runs:** Dec 11 (core stack) and Dec 12, 2026 (HTTPS), each destroyed right after testing.
 - **Code:** [`terraform/`](../terraform/)
 
