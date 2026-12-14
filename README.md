@@ -162,7 +162,7 @@ I rebuilt the same three-tier design as code with Terraform (run from AWS CloudS
 - Free S3 gateway endpoint on the private route tables
 - DNS is hosted at ACLClouds (free subdomain), not Route 53. Route 53 is the production choice, because an alias record follows the load balancer automatically
 - Tested: load balancing across both AZs, self-healing after terminating an instance, valid HTTPS certificate, HTTP-to-HTTPS redirect, SNS alert email, private database with an active managed secret
-- Cost: about $0.25 to $0.30 per hour while running. The whole of Phase 3 cost under $1 in total, and everything was destroyed afterwards
+- Cost: about $0.25 to $0.30 per hour while running. The two short test runs of Phase 3 cost about $1.30 in total (covered by free plan credits), and everything was destroyed afterwards
   
 Full walkthrough with screenshots, trade-offs and lessons: [documentation/phase-3-terraform.md](documentation/phase-3-terraform.md) · Code: [terraform/](terraform/)
 
