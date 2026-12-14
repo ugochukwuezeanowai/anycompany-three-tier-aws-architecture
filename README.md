@@ -117,6 +117,26 @@ Security will be implemented using:
 - [x] Terraform implementation, HTTPS and Secrets Manager (Phase 3)
 - [x] Final testing and documentation
 
+## Key Design Decisions and Trade-offs
+
+These come from Phases 2 and 3. Each decision has a reason and a cost. Full tables are in the [Phase 2](documentation/phase-2-build.md) and [Phase 3](documentation/phase-3-terraform.md) documents.
+
+| Decision | Why | Trade-off |
+|---|---|---|
+| One NAT Gateway per AZ | No cross-AZ dependency, so one AZ failing does not cut the other off | Two NAT gateways cost about double |
+| Single-AZ RDS MySQL (not Aurora or Multi-AZ) | The free plan blocks Multi-AZ, and MySQL is simple and cheap | No database failover in this build |
+| Security group to security group rules | Only the previous tier can connect (internet, ALB, app, DB) | Slightly more setup than CIDR ranges |
+| DB route table with no internet route | The database can never reach or be reached from the internet | Needs VPC endpoints for AWS APIs later |
+| IMDSv2 required on EC2 | Blocks SSRF-style credential theft | Old tools may need updating |
+| Session Manager (SSM) instead of SSH | No keys, no open port, auditable | Needs the IAM role and an outbound path |
+| Managed RDS secret in Secrets Manager (Phase 3) | No password in code, Terraform state or chat | The app needs IAM access to read it |
+| S3 gateway endpoint, no interface endpoints | Gateway endpoints are free | Session Manager traffic still goes through the NAT gateways |
+| TLS ends at the load balancer | Simple and standard | ALB-to-instance traffic is plain HTTP inside the private subnets |
+| ACM certificates created with the CLI | Needed before the HTTPS listener could exist | Not in Terraform, so `apply` does not recreate them |
+| Free ACLClouds subdomain instead of Route 53 | No domain cost | Manual CNAME after every rebuild, and `www` instead of the main name |
+| Terraform run from CloudShell with local state | No installs, credentials already there | No state locking or history |
+| CPU target tracking at 50% | Scales without hand-tuned thresholds | Not tuned to real traffic |
+
 ## Learning Objectives
 
 Through this project, I aim to demonstrate practical knowledge of:
