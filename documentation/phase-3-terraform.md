@@ -6,7 +6,7 @@ Phase 2 built the architecture by hand in the console ([phase-2-build.md](phase-
 - **Tool:** Terraform v1.17.3, AWS provider 6.x, run from AWS CloudShell
 - **Tag on everything:** `Project=anycompany-three-tier` (set once with `default_tags`)
 - **Account:** AWS free plan (credit-based). No paid upgrade.
-- **Cost:** about $0.25 to $0.30 per hour while the stack runs. The whole of Phase 3 cost under $1 in total, and everything was destroyed after the tests.
+- **Cost:** about $0.25 to $0.30 per hour while the stack runs. The two short test runs cost about $1.30 in total (mostly the two NAT gateways), covered by free plan credits, and everything was destroyed after the tests.
 - **Test runs:** Dec 11 (core stack) and Dec 12, 2026 (HTTPS), each destroyed right after testing.
 - **Code:** [`terraform/`](../terraform/)
 
@@ -175,7 +175,7 @@ The load balancer shows both listeners: HTTPS:443 forwards to the target group w
 
 ![Destroy complete](../screenshots/phase-3/phase3-29-destroy-complete.jpg)
 
-- **Running cost:** about $0.25 to $0.30 per hour while the stack is up. The two NAT gateways, the load balancer and the database are most of it. The runs were short, drawn from free-plan credits, and destroyed straight after testing.
+- **Running cost:** about $0.25 to $0.30 per hour while the stack is up. The two NAT gateways, the load balancer and the database are most of it. The runs were short, drawn from free-plan credits, and destroyed straight after testing. The two test runs together cost about $1.30.
 - **Left running on purpose:** the two ACM certificates (free) and the DNS records at ACLClouds. A pending or issued certificate costs nothing. Terraform does not manage them, so `destroy` does not touch them.
 - **Left from Phase 2:** the console VPC, which is free.
 
